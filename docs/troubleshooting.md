@@ -50,9 +50,9 @@ git switch feature/my-fix
 
 ---
 
-**SYMPTOM:** `git push` fails with "Permission to gandhiyaash/student-to-contributor.git denied" or a 403.
+**SYMPTOM:** `git push` fails with "Permission to codex248/student-to-contributor.git denied" or a 403.
 **CAUSE:** You cloned the original repository instead of your fork, so `origin` points somewhere you don't have write access to.
-**FIX:** Run `git remote -v` and check the URL. If it says `gandhiyaash/student-to-contributor` instead of `<your-username>/student-to-contributor`, you cloned the wrong thing — fork it first, then re-clone your fork. See [`fork-workflow.md`](fork-workflow.md).
+**FIX:** Run `git remote -v` and check the URL. If it says `codex248/student-to-contributor` instead of `<your-username>/student-to-contributor`, you cloned the wrong thing — fork it first, then re-clone your fork. See [`fork-workflow.md`](fork-workflow.md).
 
 ---
 

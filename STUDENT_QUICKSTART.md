@@ -4,7 +4,7 @@ One screen, exact commands. Full explanations: [`docs/fork-workflow.md`](docs/fo
 
 1. **Create/log into GitHub.** [github.com/signup](https://github.com/signup) if needed.
 2. **Install Git.** `git --version` — if that fails, see [`SETUP.md`](SETUP.md).
-3. **Fork the repository.** Open [github.com/gandhiyaash/student-to-contributor](https://github.com/gandhiyaash/student-to-contributor), click **Fork**.
+3. **Fork the repository.** Open [github.com/codex248/student-to-contributor](https://github.com/codex248/student-to-contributor), click **Fork**.
 4. **Clone your fork:**
    ```bash
    git clone https://github.com/<your-username>/student-to-contributor.git
@@ -37,7 +37,7 @@ One screen, exact commands. Full explanations: [`docs/fork-workflow.md`](docs/fo
     ```bash
     git push -u origin students/<your-github-username>
     ```
-12. **Open a Pull Request.** Click the "Compare & pull request" banner GitHub shows on your fork. Confirm it targets `gandhiyaash/student-to-contributor`'s `main`. Fill in the template.
+12. **Open a Pull Request.** Click the "Compare & pull request" banner GitHub shows on your fork. Confirm it targets `codex248/student-to-contributor`'s `main`. Fill in the template.
 13. **Wait for CI.** Checks run automatically. First PR ever? A maintainer has to manually approve the workflow run once — that's normal, not an error.
 14. **Respond to review.** Read the comments. Reply in the thread.
 15. **Push fixes:**
@@ -48,4 +48,4 @@ One screen, exact commands. Full explanations: [`docs/fork-workflow.md`](docs/fo
     ```
     (Same branch — it updates your existing PR automatically. No need to open a new one.)
 
-**You never push directly to `gandhiyaash/student-to-contributor`.** `origin` is always your fork.
+**You never push directly to `codex248/student-to-contributor`.** `origin` is always your fork.

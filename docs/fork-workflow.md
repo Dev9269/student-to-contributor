@@ -3,7 +3,7 @@
 This is the real open-source contribution model, and it's exactly what you'll use today:
 
 ```text
-MY REPOSITORY (gandhiyaash/student-to-contributor)
+MY REPOSITORY (codex248/student-to-contributor)
    ↓
 Student forks repository
    ↓
@@ -39,7 +39,7 @@ Merge
 Open:
 
 ```text
-https://github.com/gandhiyaash/student-to-contributor
+https://github.com/codex248/student-to-contributor
 ```
 
 Click **Fork** (top-right of the page). This creates a full copy of the repository under your own GitHub account: `https://github.com/<your-username>/student-to-contributor`.
@@ -74,7 +74,7 @@ origin  https://github.com/<your-username>/student-to-contributor.git (push)
 **`origin`** is your fork — the only remote you have push access to. There's no `upstream` remote yet because you haven't added one; you don't need to for today's contribution (you'll open your PR straight from `origin` against the original repo on GitHub's website — no `upstream` remote required for that). If you ever want to pull in new changes from the original repository later, you'd add it yourself:
 
 ```bash
-git remote add upstream https://github.com/gandhiyaash/student-to-contributor.git
+git remote add upstream https://github.com/codex248/student-to-contributor.git
 ```
 
 Then `upstream` = the original workshop repository, `origin` = your fork. Keep that distinction in mind: **you push to `origin`, and your Pull Request targets `upstream`** (GitHub handles the "targets upstream" part automatically when you click "New Pull Request" from your fork).
@@ -123,10 +123,10 @@ This pushes to `origin` — your fork. It cannot push to the original repository
 
 ## Step 10 — Open the Pull Request
 
-GitHub will show a banner on your fork's page: **"Compare & pull request."** Click it. Confirm the base repository is `gandhiyaash/student-to-contributor` (`main` branch) and the head repository is your fork's branch. Fill in the PR template, then click **Create pull request**.
+GitHub will show a banner on your fork's page: **"Compare & pull request."** Click it. Confirm the base repository is `codex248/student-to-contributor` (`main` branch) and the head repository is your fork's branch. Fill in the PR template, then click **Create pull request**.
 
 ```text
-YOUR FORK → YOUR BRANCH → PULL REQUEST → gandhiyaash/student-to-contributor
+YOUR FORK → YOUR BRANCH → PULL REQUEST → codex248/student-to-contributor
 ```
 
 That's it — CI runs automatically on your PR, a maintainer reviews it, and once it's approved it gets merged into the original repository. Your fork and your local clone are untouched by that merge; you keep them for your next contribution.
@@ -134,5 +134,5 @@ That's it — CI runs automatically on your PR, a maintainer reviews it, and onc
 ## If you get stuck
 
 - Pushed but don't see a "Compare & pull request" banner? Go to your fork on GitHub, switch to your branch in the branch dropdown, then click **Contribute → Open pull request**.
-- `git push` says "Permission denied" or "403"? You're probably trying to push to the original repository instead of your fork — check `git remote -v` and confirm `origin` points to `<your-username>/student-to-contributor`, not `gandhiyaash/student-to-contributor`.
+- `git push` says "Permission denied" or "403"? You're probably trying to push to the original repository instead of your fork — check `git remote -v` and confirm `origin` points to `<your-username>/student-to-contributor`, not `codex248/student-to-contributor`.
 - More: [`troubleshooting.md`](troubleshooting.md).

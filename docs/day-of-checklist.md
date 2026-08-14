@@ -2,7 +2,7 @@
 
 ## Before students arrive
 
-- [ ] GitHub repo is public: [github.com/gandhiyaash/student-to-contributor](https://github.com/gandhiyaash/student-to-contributor)
+- [ ] GitHub repo is public: [github.com/codex248/student-to-contributor](https://github.com/codex248/student-to-contributor)
 - [ ] `main` is the default branch
 - [ ] All 10 Issues created (`bash issues/create-issues.sh` — safe to re-run, skips duplicates)
 - [ ] Labels exist: `good first issue`, `beginner`, `documentation`, `bug`, `enhancement`, `advanced`, `accessibility`

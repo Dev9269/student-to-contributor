@@ -24,7 +24,7 @@ All three issues use the fork workflow — see [`docs/fork-workflow.md`](../docs
 7. `git add students/<your-file>.md`
 8. `git commit -m "docs: add <your-name> student profile"`
 9. `git push -u origin students/<your-github-username>`
-10. Open a Pull Request on GitHub — it should target `gandhiyaash/student-to-contributor`'s `main` branch. Fill in the PR template.
+10. Open a Pull Request on GitHub — it should target `codex248/student-to-contributor`'s `main` branch. Fill in the PR template.
 
 **Success criteria:**
 - A new file exists at `students/<your-name>.md` — no existing file touched.

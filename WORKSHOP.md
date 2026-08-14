@@ -44,12 +44,12 @@ Merge
 
 🖥️ **SHOW**
 ```text
-https://github.com/gandhiyaash/student-to-contributor
+https://github.com/codex248/student-to-contributor
 ```
 Click **Fork** live on screen so students see exactly what it looks like.
 
 👨‍🎓 **STUDENTS DO**
-1. Open `https://github.com/gandhiyaash/student-to-contributor` and click **Fork**.
+1. Open `https://github.com/codex248/student-to-contributor` and click **Fork**.
 2. Clone their own fork: `git clone https://github.com/<their-username>/student-to-contributor.git`
 3. `cd student-to-contributor` and open [`README.md`](README.md).
 
@@ -336,7 +336,7 @@ Push (to your fork)
  ↓
 PR (targets the original repo)
 ```
-Pick a task, branch, make the change, test it, commit, push to your fork, open a PR against `gandhiyaash/student-to-contributor`'s `main` using the PR template. AI optional — `docs/claude-code-prompts.md` has ready prompts for anyone with access; everyone else follows the plain steps in their task file.
+Pick a task, branch, make the change, test it, commit, push to your fork, open a PR against `codex248/student-to-contributor`'s `main` using the PR template. AI optional — `docs/claude-code-prompts.md` has ready prompts for anyone with access; everyone else follows the plain steps in their task file.
 
 🎤 **SAY** (roaming while students work)
 "If you're stuck, check `docs/troubleshooting.md` first — SYMPTOM, CAUSE, FIX format, it covers almost everything that goes wrong today. If your PR shows no CI activity at all, that's expected on your very first PR — flag me, I need to manually approve the workflow run once per new contributor."

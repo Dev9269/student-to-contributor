@@ -14,7 +14,7 @@ Thanks for contributing to Coin Catcher. This document is the exact workflow eve
 
 ## 1. Fork and clone
 
-Fork [`gandhiyaash/student-to-contributor`](https://github.com/gandhiyaash/student-to-contributor) on GitHub (button, top-right), then clone **your fork** — not the original:
+Fork [`codex248/student-to-contributor`](https://github.com/codex248/student-to-contributor) on GitHub (button, top-right), then clone **your fork** — not the original:
 
 ```bash
 git clone https://github.com/<your-username>/student-to-contributor.git
