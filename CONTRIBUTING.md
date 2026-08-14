@@ -45,7 +45,7 @@ Pick a task from [`tasks/beginner.md`](tasks/beginner.md), [`tasks/intermediate.
 
 Coin Catcher is plain HTML/CSS/JS with no build step and no dependencies — there's nothing to install or compile.
 
-**Simplest way:** find `src/index.html` in your file browser (Finder/Explorer) and double-click it. It opens directly in your default browser and works fully — moving the basket, catching (or, on `main`, failing to catch) items, all of it.
+**Simplest way:** find `src/index.html` in your file browser (Finder/Explorer) and double-click it. It opens directly in your default browser and works fully — moving the basket, catching items, all of it.
 
 After you edit `src/app.js`, `src/index.html`, or `src/style.css`, just **reload the page** in your browser (Cmd+R / Ctrl+R) to see your change — no restart, no rebuild.
 
@@ -111,6 +111,7 @@ node .github/scripts/check-js-syntax.js
 node .github/scripts/check-html.js
 node .github/scripts/check-markdown.js
 node .github/scripts/check-contributors.js
+node --test
 ```
 
-No installation required — these use only Node's built-in capabilities.
+No installation required — these use only Node's built-in capabilities. `node --test` runs the game's automated tests (collision logic in `tests/collision.test.js`).
