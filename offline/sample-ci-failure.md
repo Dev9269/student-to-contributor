@@ -26,9 +26,6 @@ Some checks were not successful
 **Clicking "Details" on the failed check shows a log like:**
 
 ```text
-OK   students/alice-johnson.md
-OK   students/priya-sharma.md
-
 ❌ Validation failed
 
 Duplicate GitHub username detected:
