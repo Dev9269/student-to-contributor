@@ -131,6 +131,11 @@ window.addEventListener("keydown", (e) => {
 window.addEventListener("keyup", (e) => {
   keys[e.key] = false;
 });
+// If the window loses focus while an arrow key is held (Alt-Tab, switching
+// browser windows), no keyup ever arrives and the basket keeps drifting.
+window.addEventListener("blur", () => {
+  keys = {};
+});
 
 startBtn.addEventListener("click", startGame);
 restartBtn.addEventListener("click", startGame);
